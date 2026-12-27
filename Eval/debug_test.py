@@ -1,0 +1,4 @@
+from deepeval.metrics.contextual_relevancy import ContextualRelevancyTemplate
+import inspect
+
+print(inspect.getsource(ContextualRelevancyTemplate))
